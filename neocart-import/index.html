@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7faff" />
+  <meta name="description" content="Shop premium Apple and Samsung devices with NeoCart Import. Your trusted gadget importer." />
+  <title>NeoCart Import — Your next device, within reach.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="pulse-dot"></span> Bringing the world’s best tech closer to you <span class="announcement-sep">•</span> Pre-order with confidence</div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="NeoCart Import home">
+      <img src="images/neocart-logo.jpg" alt="NeoCart Import logo" />
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#how">How it works</a><a href="#about">Our promise</a>
+    </nav>
+    <div class="header-actions"><a class="header-whatsapp" href="https://wa.me/2349167807489" target="_blank" rel="noreferrer">Chat with us <span>↗</span></a><button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR TRUSTED GADGET IMPORTER</div>
+        <h1>Good tech.<br><span>Better access.</span></h1>
+        <p class="hero-lede">The devices you’ve been eyeing, sourced from China and brought closer to home. Discover your next favourite piece of tech with NeoCart.</p>
+        <div class="hero-ctas"><a class="button button-primary" href="#shop">Explore the collection <span>↗</span></a><a class="text-link" href="#how">How pre-order works <span>→</span></a></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>N</span><span>C</span><span>+</span></div><div><strong>A smarter way to shop tech</strong><small>Personal service. Clear choices. Easy pre-orders.</small></div></div>
+      </div>
+      <div class="hero-visual reveal reveal-delay">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=1200&q=88" alt="Premium smartphone in a clean studio setting" /></div>
+        <div class="floating-chip chip-top"><span class="chip-icon">✦</span><span><b>Curated tech</b><small>Apple · Samsung · more</small></span></div>
+        <div class="floating-chip chip-bottom"><span class="chip-check">✓</span><span><b>Simple pre-order</b><small>Choose. Confirm. Receive.</small></span></div>
+        <div class="visual-index">01 <span> / 04</span></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span class="hero-bottom-note">TECH THAT MOVES WITH YOU</span></div>
+    </section>
+
+    <section class="category-strip section-pad" id="categories">
+      <div class="section-kicker">FIND YOUR NEXT UPGRADE</div>
+      <div class="category-heading"><h2>Made for the way<br><em>you move.</em></h2><p>From everyday essentials to serious upgrades, explore the devices that fit your world.</p></div>
+      <div class="category-grid">
+        <button class="category-tile active" data-filter="All"><span class="category-number">01 / ALL TECH</span><span class="category-name">All devices</span><span class="category-arrow">↗</span><span class="category-art art-all">✳</span></button>
+        <button class="category-tile" data-filter="iPhone"><span class="category-number">02 / APPLE</span><span class="category-name">iPhone</span><span class="category-arrow">↗</span><span class="category-art art-phone">▯</span></button>
+        <button class="category-tile" data-filter="iPad"><span class="category-number">03 / APPLE</span><span class="category-name">iPad</span><span class="category-arrow">↗</span><span class="category-art art-tablet">▱</span></button>
+        <button class="category-tile" data-filter="Watch"><span class="category-number">04 / WEARABLES</span><span class="category-name">Smartwatches</span><span class="category-arrow">↗</span><span class="category-art art-watch">◉</span></button>
+        <button class="category-tile" data-filter="Samsung"><span class="category-number">05 / GALAXY</span><span class="category-name">Samsung</span><span class="category-arrow">↗</span><span class="category-art art-samsung">◇</span></button>
+      </div>
+    </section>
+
+    <section class="shop-section section-pad" id="shop">
+      <div class="shop-top"><div><div class="section-kicker">THE NEO CART EDIT</div><h2>Tech worth<br><em>looking forward to.</em></h2></div><div class="shop-intro"><p>Explore our featured picks. Choose your preferred configuration and send your pre-order directly to our team.</p><div class="shop-controls"><div class="search-box"><span>⌕</span><input id="product-search" type="search" placeholder="Search devices..." aria-label="Search devices"></div><select id="sort-products" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></div></div></div>
+      <div class="filter-row" id="filter-row"><button class="filter-pill selected" data-filter="All">All products <span>06</span></button><button class="filter-pill" data-filter="iPhone">iPhone</button><button class="filter-pill" data-filter="iPad">iPad</button><button class="filter-pill" data-filter="Watch">Watches</button><button class="filter-pill" data-filter="Samsung">Samsung</button></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="catalogue-note"><span class="note-star">✳</span><p><strong>Looking for something specific?</strong> We can help source other Apple and Samsung devices too. Tell us what you have in mind.</p><a href="https://wa.me/2349167807489?text=Hello%20NeoCart%2C%20I%27m%20looking%20for%20a%20device%20that%20isn%27t%20listed%20on%20your%20website." target="_blank" rel="noreferrer">Ask us to source it <span>↗</span></a></div>
+    </section>
+
+    <section class="statement-section" id="about"><div class="statement-mark">N<span>.</span></div><div class="statement-content"><div class="section-kicker light-kicker">A BETTER WAY TO GET YOUR TECH</div><h2>Big on the details.<br><em>Easy on the process.</em></h2><p>NeoCart makes it easier to access the devices you love. We help you explore your options, select the right configuration and place your pre-order with our team — all in a few simple steps.</p><a class="button button-light" href="https://wa.me/2349167807489" target="_blank" rel="noreferrer">Talk to NeoCart <span>↗</span></a></div><div class="statement-decoration">N / 01</div></section>
+
+    <section class="how-section section-pad" id="how"><div class="how-heading"><div class="section-kicker">NO GUESSWORK. JUST GOOD TECH.</div><h2>Your next device,<br><em>in three moves.</em></h2></div><div class="steps-grid"><article class="step-card"><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Find your device</h3><p>Browse the collection, compare options and choose the product that feels right for you.</p><span class="step-line"></span></article><article class="step-card"><span class="step-no">02</span><div class="step-icon">↗</div><h3>Send your pre-order</h3><p>Select the available colour, storage or size, then send your exact preferences to us on WhatsApp.</p><span class="step-line"></span></article><article class="step-card"><span class="step-no">03</span><div class="step-icon">✦</div><h3>We take it from here</h3><p>Our team confirms the details with you and guides you through the next steps.</p><span class="step-line"></span></article></div></section>
+
+    <section class="closing-cta"><div class="cta-orb"></div><div class="section-kicker light-kicker">THE NEXT UPGRADE STARTS HERE</div><h2>Ready when<br><em>you are.</em></h2><p>Have a device in mind? Let’s make getting it a little easier.</p><a class="button button-light" href="https://wa.me/2349167807489?text=Hello%20NeoCart%20Import%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noreferrer">Start a conversation <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer"><div class="footer-top"><a class="brand footer-brand" href="#top"><img src="images/neocart-logo.jpg" /></a><p>Your trusted gadget importer.<br>Better access to the tech you love.</p><a class="footer-contact" href="https://wa.me/2349167807489" target="_blank" rel="noreferrer">+234 916 780 7489 <span>↗</span></a></div><div class="footer-bottom"><span>© <span id="year"></span> NeoCart Import. All rights reserved.</span><span>APPLE · SAMSUNG · YOUR NEXT FAVOURITE DEVICE</span><a href="#top">Back to top ↑</a></div></footer>
+
+  <div class="modal-backdrop" id="product-modal" aria-hidden="true"><div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" id="modal-close" aria-label="Close product details">×</button><div class="modal-image"><img id="modal-image" src="" alt=""/><span class="modal-brand" id="modal-brand"></span></div><div class="modal-details"><div class="section-kicker">MAKE IT YOURS</div><h2 id="modal-title">Product name</h2><p class="modal-description" id="modal-description"></p><div class="modal-price" id="modal-price"></div><div class="option-group"><div class="option-label"><span>Colour</span><strong id="selected-colour-label"></strong></div><div class="swatch-list" id="colour-options"></div></div><div class="option-group" id="storage-group"><div class="option-label"><span>Storage</span><strong id="selected-storage-label"></strong></div><div class="choice-list" id="storage-options"></div></div><div class="option-group" id="size-group"><div class="option-label"><span>Size / variant</span><strong id="selected-size-label"></strong></div><div class="choice-list" id="size-options"></div></div><div class="quantity-row"><span>Quantity</span><div class="quantity-control"><button id="qty-minus" aria-label="Decrease quantity">−</button><strong id="quantity">1</strong><button id="qty-plus" aria-label="Increase quantity">+</button></div></div><div class="modal-total"><span>Estimated total</span><strong id="modal-total"></strong></div><button class="button button-primary modal-order" id="whatsapp-order">Pre-order on WhatsApp <span>↗</span></button><small class="modal-footnote">Your selection will be sent to NeoCart for confirmation. Prices shown are editable demo prices.</small></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="products.js"></script><script src="app.js"></script>
+</body>
+</html>
